@@ -1,0 +1,14 @@
+# SPSS artifacts and data
+*.sav
+*.zsav
+*.por
+*.spv
+*.log
+
+# Outputs (keep code-only repo)
+reports/
+outputs/
+
+# OS junk
+.DS_Store
+Thumbs.db
